@@ -46,7 +46,7 @@ SLO directamente en throughput. Ver detalle en la página "Modelos de carga".
 - Base de datos H2 en memoria (`jdbc:h2:mem:regdb`), vive mientras vive el
   proceso — se reinicia entre corridas para evitar contaminación por ids
   duplicados.
-- Máquina: [completar: CPU/RAM de tu equipo], Windows 11.
+- Máquina: Intel Core i7-13620H (13th Gen), 16 GB RAM LPDDR5, Windows 11.
 - Generador de carga: k6 v2.2.0, ejecutado en la misma máquina que el
   servicio (ambiente no aislado — limitación conocida, ver "Riesgos").
 
